@@ -1,0 +1,18 @@
+body {
+    font-family: Arial;
+    background: #ebe6e6;
+}
+
+.form-container {
+    width: 300px;
+    margin: 80px auto;
+    padding: 20px;
+    background: rgb(197, 248, 58);
+    box-shadow: 0px 0px 10px rgb(88, 31, 31);
+}
+
+input, select, button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}

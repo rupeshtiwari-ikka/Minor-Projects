@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Admission Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Patel College Of Science & Technology</h2>
+
+    <form action="submit.php" method="POST">
+        <input type="text" name="name" placeholder="Full Name" required>
+
+        <input type="email" name="email" placeholder="Email" required>
+
+        <input type="text" name="phone" placeholder="Mobile Number" required>
+
+         <input type="number" name="marks" placeholder="10th Marks (%)" required>
+
+
+        <input type="number" name="marks" placeholder="12th Marks (%)" required>
+
+        <select name="course">
+            <option>Diploma</option>
+            <option>BCA</option>
+            <option>BTech</option>
+            <option>BBA</option>
+            <option>MTech</option>
+        </select>
+
+        <input type="text" name="city" placeholder="Preferred City">
+
+        <button type="submit">Apply Now</button>
+    </form>
+</div>
+
+</body>
+</html>
